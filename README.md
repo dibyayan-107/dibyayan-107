@@ -57,7 +57,6 @@
 - 📖 Worldwide Cyber Crime Data Analysis using Snowflake and Power BI
 
 ## 📫 Connect With Me
-- GitHub: [My GitHub Profile](https://github.com/dibyayan-107)
 - LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/dibyayan-paul-04493733a)
 
 ---
