@@ -52,7 +52,6 @@
 
 
 ## 📂 Projects
-- 📚 Library Management System using Python
 - 📊 National Cyber Crime Data Analysis using Snowflake and Power BI
 - 📖 Worldwide Cyber Crime Data Analysis using Snowflake and Power BI
 
